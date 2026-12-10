@@ -1,26 +1,140 @@
 @import "tailwindcss";
 
+/* Design tokens — paleta inspirada en el lenguaje visual de referencia */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --cream: #f9f9f0;
+  --ink: #1a1a1a;
+  --ink-soft: rgba(28, 28, 28, 0.8);
+  --ink-muted: rgba(28, 28, 28, 0.55);
+  --line: rgba(28, 28, 28, 0.18);
+  --yellow: #ffdc7e;
+  --sage: #d6deb9;
+  --coral: #de8a74;
+  --lavender: #bd9fc3;
+  --blue: #a9c3e0;
+  --blue-deep: #8eadd3;
+  --brown: #191512;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: var(--cream);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-yellow: var(--yellow);
+  --color-sage: var(--sage);
+  --color-coral: var(--coral);
+  --color-lavender: var(--lavender);
+  --color-blue: var(--blue);
+  --color-blue-deep: var(--blue-deep);
+  --color-brown: var(--brown);
+
+  --font-sans: var(--font-sans-face), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: var(--font-display-face), Georgia, serif;
+
+  /* Escala tipográfica fluida */
+  --text-giant: clamp(4.5rem, 2rem + 11vw, 11rem);
+  --text-giant--line-height: 1;
+  --text-giant--letter-spacing: -0.02em;
+  --text-display: clamp(3rem, 1.6rem + 6.5vw, 8.5rem);
+  --text-display--line-height: 0.98;
+  --text-display--letter-spacing: -0.015em;
+  --text-h2: clamp(2.1rem, 1.5rem + 2.4vw, 3.6rem);
+  --text-h2--line-height: 1.12;
+  --text-h2--letter-spacing: -0.015em;
+  --text-lead: clamp(1.5rem, 1.15rem + 1.5vw, 2.6rem);
+  --text-lead--line-height: 1.2;
+  --text-lead--letter-spacing: -0.01em;
+  --text-body: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --text-body--line-height: 1.6;
+
+  --radius-section: 2rem;
+  --radius-card: 1rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+/* Prosa del portafolio */
+.prose-tqs {
+  color: var(--ink-soft);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+}
+.prose-tqs > * + * {
+  margin-top: 1.25em;
+}
+.prose-tqs strong,
+.prose-tqs b {
+  color: var(--ink);
+  font-weight: 600;
+}
+.prose-tqs p a,
+.prose-tqs li a {
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+  text-underline-offset: 3px;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+/* Placeholder de imagen */
+.ph {
+  background-color: color-mix(in oklab, var(--ph-tone, var(--sage)) 70%, white);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent 0 14px,
+    rgba(26, 26, 26, 0.05) 14px 15px
+  );
+}
+.ph-dark {
+  background-color: #3b3a35;
+  background-image:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 220, 126, 0.18), transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgba(189, 159, 195, 0.22), transparent 55%),
+    repeating-linear-gradient(-45deg, transparent 0 18px, rgba(255, 255, 255, 0.04) 18px 19px);
+}
+
+/* Tablas de evaluación */
+.table-tqs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+.table-tqs th,
+.table-tqs td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.table-tqs tr:first-child td {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

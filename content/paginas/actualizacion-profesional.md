@@ -1,0 +1,83 @@
+---
+title: Actualización profesional
+indicador: Se actualiza buscando profundizar su conocimiento y mejorar su práctica pedagógica.
+evidencia: Salud bucal en la primera infancia · Proyecto «Sonríe Conmigo»
+---
+
+## Fundamentación
+
+Cinco años de formación me han permitido adquirir los conocimientos y las herramientas necesarias para comenzar a ejercer como educadora de párvulos. Sin embargo, soy consciente de que estos no serán suficientes para responder a todos los desafíos a los que me voy a enfrentar durante los próximos años. Vivimos en un mundo que avanza rápidamente, en el que constantemente surgen nuevos conocimientos y se producen cambios sociales, culturales y tecnológicos. A medida que vaya ejerciendo, me encontraré con nuevas realidades, necesidades y situaciones frente a las cuales probablemente no sepa cómo actuar. Es por esto que considero tan importante mantenerme en constante formación para mejorar mi práctica pedagógica, comprendiendo, tal como plantea Imbernón (2024), que la formación permanente no consiste únicamente en adquirir nuevos conocimientos, sino también en reflexionar sobre la propia práctica y transformarla a partir de ellos.
+
+Desde mi comprensión, este indicador implica ser capaz de reconocer qué aspectos de mi práctica necesito mejorar, qué conocimientos me falta adquirir y tomar la iniciativa de buscarlos. Esto se vincula con el Dominio D del Marco para la Buena Enseñanza de Educación Parvularia (2019), que plantea la importancia de reflexionar sobre nuestra práctica, identificar nuestras necesidades de formación y actualizar nuestros conocimientos para mejorar nuestro quehacer pedagógico. Al final, mantenerme actualizada no solo responde a mi necesidad de seguir creciendo como profesional, sino también a la responsabilidad que tengo de ofrecerles a los niños y niñas las mejores oportunidades de aprendizaje y desarrollo posibles.
+
+Una de las experiencias que me permitió comprender mejor esta responsabilidad fue profundizar en una temática que, hasta ese momento, no había considerado tan relevante dentro de mi formación: la salud bucal.
+
+Estoy segura de que un cepillo y una pasta de dientes fueron los causantes de varias discusiones familiares cuando era chica. Recuerdo los chantajes a los que había que recurrir para que accediera a lavarme los dientes y lo importante que era para mí tener una pasta de dientes y un cepillo rosados. Hoy agradezco todas esas veces que insistieron en que me lavara los dientes, porque es un hábito que tengo completamente interiorizado. Pero ¿por qué es tan importante tener una buena higiene oral? Antes de asistir a la charla del odontólogo Francisco, siempre la relacioné con la limpieza, la prevención de caries y el mantener una dentadura sana, pero desconocía en profundidad su importancia.
+
+Llegué a esta charla y a conocer el proyecto «Sonríe Conmigo» a partir de la necesidad de defender este indicador. Si bien durante la carrera estudié de manera autónoma distintas temáticas que me generaban interés, no contaba con evidencias concretas de estos procesos. Por esto, decidí aprovechar esta oportunidad sin dimensionar el aporte que podría tener en mi formación y práctica pedagógica.
+
+El proyecto «Sonríe Conmigo», desarrollado en la Clínica Universidad de los Andes en conjunto con la Facultad de Odontología, surge al reconocer que la salud oral de los pacientes pediátricos hospitalizados muchas veces queda desplazada frente a otras necesidades médicas. Su propósito es incorporar el cuidado bucal dentro de la atención integral de los pacientes, utilizando la educación y la actualización de los conocimientos del personal de salud como herramientas para mejorar sus prácticas.
+
+Si bien la charla abordaba la salud bucal desde un contexto hospitalario, surgió en mí el interés por investigar su importancia durante la primera infancia y comprender qué responsabilidad tenemos las educadoras de párvulos en su promoción y cuidado.
+
+A través de esta investigación, comprendí que la salud bucal tiene implicancias tanto en el desarrollo físico como en el social y emocional de los niños y niñas. Agudelo-Ramírez et al. (2023) explican que la dentición temporal cumple un rol fundamental en la masticación, la nutrición, el desarrollo del habla y la autoestima. Una alteración en la salud bucal puede dificultar la alimentación, generar inseguridad al hablar o sonreír e interferir en las relaciones sociales y la participación en actividades cotidianas. Incluso, los autores relacionan la presencia de caries con el ausentismo escolar y la desnutrición infantil en determinados contextos.
+
+Por su parte, Palma et al. (2010) explican que las caries no tratadas oportunamente pueden provocar dolor e infecciones que incluso requieran hospitalización, además de afectar la alimentación, el crecimiento y el desarrollo físico. Esto me permitió comprender que la salud bucal no debe abordarse de manera aislada, sino como parte de la salud y el bienestar integral de los niños y niñas.
+
+Considerando que durante la primera infancia se comienzan a construir los hábitos de autocuidado, las educadoras de párvulos cumplimos un rol fundamental en este proceso. El Ministerio de Salud (2009), a través del manual metodológico *Salud bucal para párvulos*, reconoce la importancia de nuestra labor, dada la oportunidad que tenemos de relacionarnos diariamente con los niños y niñas y sus familias, contribuyendo desde la educación a la prevención de enfermedades y la promoción de hábitos saludables.
+
+Desde lo pedagógico, podemos diseñar experiencias que permitan a los niños conocer las partes de su boca y sus funciones, comprender cómo y por qué deben cuidarlas y familiarizarse con el rol del odontólogo, evitando asociar su visita al miedo o al castigo. Para ello, podemos utilizar cuentos, juegos, dramatizaciones y canciones, además de aprovechar los momentos de la rutina diaria para modelar y acompañar estas prácticas.
+
+Esto se vincula directamente con las Bases Curriculares de la Educación Parvularia (2018), tanto desde el principio de bienestar como desde el núcleo de Identidad y Autonomía, que promueve la adquisición progresiva de prácticas de higiene y cuidado personal. Por lo tanto, nuestra labor no debiese limitarse a asegurarnos de que los niños se laven los dientes, sino también a generar oportunidades de aprendizaje que les permitan comprender el sentido de esta práctica y adquirir autonomía en el cuidado de su salud.
+
+Igualmente importante es el trabajo con las familias, ya que la construcción de estos hábitos requiere continuidad entre el hogar y el establecimiento educativo. Agudelo-Ramírez et al. (2023) evidencian, a través de una investigación realizada con agentes educativas y familias, cómo la adquisición de nuevos conocimientos sobre salud bucal permitió a las educadoras modificar sus propias comprensiones, transmitir lo aprendido y promover cambios en las prácticas de cuidado de las familias. Esto demuestra cómo nuestra propia actualización profesional puede repercutir también en los conocimientos y prácticas de otros adultos significativos para los niños y niñas.
+
+## Evidencias
+
+Si bien la asistencia a la charla y la lectura del proyecto «Sonríe Conmigo» aportaban a mi actualización profesional, sentía que lo aprendido quedaba con un vacío si no buscaba cómo llevarlo a mi práctica pedagógica.
+
+Para esto, con la ayuda de la inteligencia artificial, seleccioné dos textos: la Guía de orientación para la salud bucal en los primeros años de vida, de Palma et al. (2010), para comprender sus implicancias en el desarrollo infantil; y la investigación Salud bucal en la primera infancia: estrategia con agentes educativas y acudientes, de Agudelo-Ramírez et al. (2023), para conocer estrategias pedagógicas y profundizar en nuestro rol como educadoras y en el trabajo con las familias.
+
+Como evidencia, adjunto ambos textos intervenidos con destacados y anotaciones personales, el folleto que nos entregaron en la charla y el enlace al documento del proyecto «Sonríe Conmigo».
+
+Estas evidencias reflejan mi iniciativa por adquirir nuevos conocimientos y buscar cómo llevarlos a mi práctica pedagógica, en concordancia con nuestro perfil de egreso, que promueve la actualización permanente y la formación interdisciplinaria para favorecer el desarrollo integral de los niños y niñas.
+
+## Análisis
+
+¿Cómo esta instancia de actualización y el haber profundizado en esta temática aportan realmente a mi práctica pedagógica? Incluso yo, antes de realizar este proceso, reconocía la importancia de la salud bucal, pero no dimensionaba cuánto podía aportar desde mi profesión al bienestar integral de los niños y niñas.
+
+Una de las cosas más valiosas de este proceso fue poder volver a mirar una situación que viví durante mi práctica profesional desde los nuevos conocimientos adquiridos. Este año ingresé a un establecimiento en el que un 92 % de los estudiantes se encontraba en situación de vulnerabilidad socioeconómica. Una de las cosas que más me impactó fue el estado de los dientes de los niños y niñas, quienes, teniendo entre cuatro y seis años, ya presentaban en algunos casos un deterioro importante en su dentadura, situación que pude confirmar al acompañarlos a sus visitas al dentista durante ambos semestres.
+
+Esto me generó tanta preocupación que le planteé a mi educadora la posibilidad de incorporar el lavado de dientes durante la jornada escolar. Sin embargo, el establecimiento contaba con ocho lavamanos para casi cien niños, además de las dificultades que implicaba solicitar un cepillo y una pasta de dientes a cada familia. En ese momento comprendí sus motivos y no seguí buscando alternativas.
+
+Hoy me cuestiono por qué, frente a una necesidad que había sido capaz de reconocer y que tanto me preocupaba, no busqué otras formas de abordarla. Creo que, por una parte, me faltaba confianza para proponer cambios, pero tampoco contaba con los conocimientos necesarios para fundamentar mi propuesta. Pensaba que el lavado de dientes no iba a revertir los problemas bucales que ya presentaban algunos niños, sin detenerme a pensar en la importancia de contribuir a la construcción de un hábito y prevenir nuevos problemas.
+
+Si hoy volviera a enfrentarme a esta realidad, tendría mayores argumentos para fundamentar mi propuesta y buscaría, junto al equipo educativo, distintas formas de abordar esta necesidad. A partir de la investigación de Agudelo-Ramírez et al. (2023), podría diseñar experiencias lúdicas utilizando modelos de la boca y recursos audiovisuales, e incluso aprovechar las visitas al dentista como oportunidades de aprendizaje. También buscaría trabajar con las familias, no desde la exigencia de que incorporen ciertos hábitos, sino desde la comprensión de su realidad y entregándoles herramientas para abordar sus dificultades.
+
+Considero que esta situación refleja lo que plantea Imbernón (2024) respecto a la formación permanente como una oportunidad para reflexionar sobre nuestra práctica y transformarla. Frente a una misma necesidad y bajo las mismas limitaciones del contexto, lo que marcaría la diferencia serían mis conocimientos y herramientas para abordarla. Hoy soy capaz de fundamentar mejor mis decisiones, reconocer oportunidades de aprendizaje que antes no veía y buscar distintas estrategias para responder a una problemática, aspectos que también se promueven en nuestro perfil de egreso.
+
+Esto me lleva a cuestionarme cuántas otras necesidades de los niños y niñas puedo estar pasando por alto o cuántas oportunidades de aprendizaje puedo estar dejando pasar por no contar con los conocimientos suficientes. Muchas veces, al pensar en qué necesito seguir aprendiendo como educadora, pienso en las disciplinas que enseño o las metodologías que utilizo. Sin embargo, si uno de los propósitos de nuestra profesión es favorecer el desarrollo integral, limitar mis conocimientos a estas áreas también estaría limitando mi capacidad de responder a las necesidades de los niños y niñas.
+
+Por otra parte, conocer el proyecto «Sonríe Conmigo» me permitió comprender el sentido de la formación interdisciplinaria y del trabajo colaborativo que promueve nuestro perfil de egreso. No tengo por qué contar con todos los conocimientos para abordar una problemática, pero sí debo reconocer cuándo necesito acudir a otros profesionales, aprender de ellos y poner mis propios conocimientos pedagógicos al servicio de un propósito común. Esto también amplió mi mirada sobre los espacios en los que puedo ejercer mi profesión y las distintas formas en las que puedo contribuir al bienestar de los niños y niñas.
+
+Durante estos cinco años de carrera, he acudido constantemente a mis apuntes o a internet para profundizar en distintas temáticas. Si bien reconozco en mí esta iniciativa por aprender autónomamente, mis búsquedas generalmente respondían a necesidades del momento. Esta experiencia me permitió fortalecer mis habilidades investigativas al formular inquietudes, seleccionar fuentes y analizar su aporte a mi práctica. Comprendí así el valor de realizar procesos de actualización más profundos e intencionados y, tal como plantea el Marco para la Buena Enseñanza de Educación Parvularia (2019), la importancia de reflexionar constantemente sobre mi práctica para reconocer mis propias necesidades de formación.
+
+## Proyección profesional
+
+A partir de esta actualización, me propongo incorporar la preocupación por la salud bucal dentro de mi futuro ejercicio profesional, evaluando la posibilidad de incluir el lavado de dientes en la rutina y diseñando experiencias entretenidas que permitan a los niños comprender su importancia. También me gustaría compartir lo aprendido con las familias mediante videos, folletos o pequeñas misiones que permitan a los niños registrar sus hábitos de autocuidado y compartir sus avances.
+
+Por otra parte, hay aspectos de mi formación en los que sé que todavía necesito profundizar. Uno de ellos es el inglés, no solo aprender el idioma, sino también adquirir herramientas para enseñarlo durante la primera infancia. Para esto, mi plan es realizar un curso de inglés, irme de intercambio a Australia a fines del próximo año y posteriormente realizar algún curso o posgrado enfocado en su enseñanza. También me gustaría profundizar en las necesidades educativas especiales y la atención a la diversidad para responder de manera pertinente a las necesidades de todos los niños y niñas.
+
+Más allá de estas metas, me propongo hacer de la actualización una práctica habitual, destinando tiempo a leer, asistir a charlas, conocer nuevas investigaciones y aprender de otros profesionales. Igualmente, considero importante evaluar cómo estos conocimientos se traducen en mejoras en mi práctica y en el aprendizaje de los niños y niñas.
+
+Hoy comprendo que actualizarme permanentemente, tal como lo establece nuestro perfil de egreso, no es solo una responsabilidad que tengo con mi propio desarrollo profesional, sino también con los niños y niñas. Lo importante no es cuánto conocimiento sea capaz de adquirir, sino qué hago con él y cómo lo pongo al servicio de su aprendizaje, desarrollo y bienestar.
+
+## Referencias bibliográficas
+
+- Agudelo-Ramírez, A., Galvis-Aricapa, J. A., & Villegas-García, E. (2023). Salud bucal en la primera infancia: estrategia con agentes educativas y acudientes. *Revista Cuidarte, 14*(2), Artículo e2676. <https://doi.org/10.15649/cuidarte.2676>
+- Aránguiz, F. (s. f.). *Manual técnico y guía metodológica: Proyecto “Sonríe Conmigo”. Programa de educación y promoción en salud oral preventiva en pacientes pediátricos hospitalizados*. Universidad de los Andes, Facultad de Odontología. <https://online.fliphtml5.com/bvlwn/Sonrie-Conmigo/>
+- Imbernón, F. (2024). Formación del profesorado y políticas educativas. *Revista e-Curriculum, 22*, Artículo e65534. <https://doi.org/10.23925/1809-3876.2024v22e65534>
+- Palma, C., Cahuana, A., & Gómez, L. (2010). Guía de orientación para la salud bucal en los primeros años de vida. *Acta Pediátrica Española, 68*(7), 351–357.
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación. <https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf>
+- Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia: Referente para una práctica pedagógica reflexiva y pertinente*. Ministerio de Educación. <https://parvularia.mineduc.cl/wp-content/uploads/sites/34/2019/08/MBE_EP-Final.pdf>
+- Universidad de los Andes. (s. f.). *Perfil de egreso: Educación de Párvulos con Menciones*. Escuela de Educación.
