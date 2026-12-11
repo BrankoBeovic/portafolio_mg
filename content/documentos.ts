@@ -83,6 +83,8 @@ export const documentos: Record<string, Documentos> = {
   "juego-eje-articulador": {
     planificacion: "/docs/juego-eje-articulador/planificacion.pdf",
     evaluacion: null,
+    video: "/videos/juego-eje-articulador.mp4",
+    videoPoster: "/videos/juego-eje-articulador.jpg",
   },
   "actualizacion-profesional": {
     evidencias: [
