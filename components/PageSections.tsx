@@ -52,7 +52,7 @@ export default function PageSections({
   return (
     <>
       {body.map((s, n) => {
-        const section = { ...s, eyebrow: String(n + 1).padStart(2, "0") };
+        const section = s;
         const img = `${slug}/${slugify(s.title)}`;
         const pdfs = n === pdfAt && docs ? <PdfSlots docs={docs} /> : null;
         const color = n % 2 === 0 ? cycle[(start + n / 2) % cycle.length] : undefined;

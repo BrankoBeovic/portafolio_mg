@@ -66,7 +66,6 @@ export default function Home() {
                 className="group flex flex-1 flex-col gap-6 rounded-[var(--radius-card)] p-6 transition-transform duration-300 hover:-translate-y-1 md:p-7"
                 style={{ background: accentVar[n.homeAccent ?? n.accent] }}
               >
-                <span className="text-sm font-medium text-ink-soft">0{i + 1}</span>
                 <h3 className="max-w-[12ch] text-[clamp(1.7rem,1.3rem+1.3vw,2.3rem)] leading-[1.12] tracking-[-0.015em]">
                   {n.label}
                 </h3>
@@ -118,7 +117,6 @@ export default function Home() {
                     sizes="(min-width: 768px) 22vw, 100vw"
                   />
                   <div className="md:col-span-7 md:col-start-5">
-                    <span className="mb-3 block text-sm font-medium text-ink-soft">0{i + 1}</span>
                     <h3 className="display text-[clamp(1.9rem,1.4rem+1.8vw,3rem)] leading-[1.12] tracking-tight text-balance">
                       {n.label}
                     </h3>

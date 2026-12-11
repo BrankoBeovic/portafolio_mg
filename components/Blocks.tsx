@@ -84,7 +84,6 @@ function BlockView({ block: b }: { block: Block }) {
         <ul className="!my-8 border-t border-line">
           {b.items.map((q, k) => (
             <li key={k} className="flex items-start gap-4 border-b border-line py-4 text-ink">
-              <span className="mt-1 text-sm text-ink-muted">{String(k + 1).padStart(2, "0")}</span>
               <span className="italic">{q}</span>
             </li>
           ))}
