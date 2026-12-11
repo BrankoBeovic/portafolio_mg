@@ -28,6 +28,12 @@ import lenguajeVerbal5 from "./img/lenguaje-verbal-5.jpg";
 import lenguajeVerbal6 from "./img/lenguaje-verbal-6.jpg";
 import lenguajeVerbal7 from "./img/lenguaje-verbal-7.jpg";
 import lenguajeVerbal8 from "./img/lenguaje-verbal-8.jpg";
+import pensamiento1 from "./img/pensamiento-1.jpg";
+import pensamiento2 from "./img/pensamiento-2.jpg";
+import pensamiento3 from "./img/pensamiento-3.jpg";
+import pensamiento4 from "./img/pensamiento-4.jpg";
+import pensamiento5 from "./img/pensamiento-5.jpg";
+import pensamiento6 from "./img/pensamiento-6.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -53,6 +59,13 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  // Pensamiento matemático: fotos de la carpeta del Drive.
+  "pensamiento-matematico/fundamentacion.jpg": pensamiento1,
+  "pensamiento-matematico/evidencia.jpg": pensamiento2,
+  "pensamiento-matematico/analisis-critico-1.jpg": pensamiento3,
+  "pensamiento-matematico/analisis-critico-2.jpg": pensamiento4,
+  "pensamiento-matematico/analisis-critico-3.jpg": pensamiento5,
+  "pensamiento-matematico/proyeccion.jpg": pensamiento6,
   // Lenguaje verbal: fotos de la carpeta del Drive.
   "lenguaje-verbal/fundamentacion.jpg": lenguajeVerbal1,
   "lenguaje-verbal/evidencia.jpg": lenguajeVerbal2,
@@ -110,4 +123,6 @@ export const horizontalImages = new Set<string>([
   "lenguaje-verbal/analisis-1.jpg",
   "lenguaje-verbal/analisis-3.jpg",
   "lenguaje-verbal/proyeccion-y-reflexion-2.jpg",
+  "pensamiento-matematico/evidencia.jpg",
+  "pensamiento-matematico/analisis-critico-1.jpg",
 ]);
