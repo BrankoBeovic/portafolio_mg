@@ -12,6 +12,14 @@ import selloIntuicion from "./img/sello-intuicion-intencionalidad.jpg";
 import selloEticaEquipo1 from "./img/sello-etica-equipo-formacion-1.jpg";
 import selloEticaEquipo2 from "./img/sello-etica-equipo-formacion-2.jpg";
 import selloMirarHaciaAtras from "./img/sello-mirar-hacia-atras.jpg";
+import juego1 from "./img/juego-1.jpg";
+import juego2 from "./img/juego-2.jpg";
+import juego3 from "./img/juego-3.jpg";
+import juego4 from "./img/juego-4.jpg";
+import juego5 from "./img/juego-5.jpg";
+import juego6 from "./img/juego-6.jpg";
+import juego7 from "./img/juego-7.jpg";
+import juego8 from "./img/juego-8.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -37,6 +45,15 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  // Juego como eje articulador: una foto por espacio, en el orden de la página.
+  "juego-eje-articulador/fundamentacion.jpg": juego1,
+  "juego-eje-articulador/evidencia.jpg": juego2,
+  "juego-eje-articulador/analisis-critico-1.jpg": juego3,
+  "juego-eje-articulador/analisis-critico-2.jpg": juego4,
+  "juego-eje-articulador/analisis-critico-3.jpg": juego5,
+  "juego-eje-articulador/proyeccion-1.jpg": juego6,
+  "juego-eje-articulador/proyeccion-2.jpg": juego7,
+  "juego-eje-articulador/proyeccion-3.jpg": juego8,
   "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": selloCreatividadCercania1,
   "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": selloCreatividadCercania2,
   "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg": selloIntuicion,
