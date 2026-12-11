@@ -20,6 +20,13 @@ import juego5 from "./img/juego-5.jpg";
 import juego6 from "./img/juego-6.jpg";
 import juego7 from "./img/juego-7.jpg";
 import juego8 from "./img/juego-8.jpg";
+import lenguajeVerbal1 from "./img/lenguaje-verbal-1.jpg";
+import lenguajeVerbal2 from "./img/lenguaje-verbal-2.jpg";
+import lenguajeVerbal3 from "./img/lenguaje-verbal-3.jpg";
+import lenguajeVerbal4 from "./img/lenguaje-verbal-4.jpg";
+import lenguajeVerbal5 from "./img/lenguaje-verbal-5.jpg";
+import lenguajeVerbal6 from "./img/lenguaje-verbal-6.jpg";
+import lenguajeVerbal7 from "./img/lenguaje-verbal-7.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -45,6 +52,14 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  // Lenguaje verbal: fotos de la carpeta del Drive.
+  "lenguaje-verbal/fundamentacion.jpg": lenguajeVerbal1,
+  "lenguaje-verbal/evidencia.jpg": lenguajeVerbal2,
+  "lenguaje-verbal/analisis-1.jpg": lenguajeVerbal3,
+  "lenguaje-verbal/analisis-2.jpg": lenguajeVerbal4,
+  "lenguaje-verbal/analisis-3.jpg": lenguajeVerbal5,
+  "lenguaje-verbal/analisis-4.jpg": lenguajeVerbal6,
+  "lenguaje-verbal/proyeccion-y-reflexion-1.jpg": lenguajeVerbal7,
   // Juego como eje articulador: una foto por espacio, en el orden de la página.
   "juego-eje-articulador/fundamentacion.jpg": juego1,
   "juego-eje-articulador/evidencia.jpg": juego2,
@@ -90,4 +105,6 @@ export const imagePositions: Record<string, string> = {
  */
 export const horizontalImages = new Set<string>([
   "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg",
+  "lenguaje-verbal/analisis-1.jpg",
+  "lenguaje-verbal/analisis-3.jpg",
 ]);
