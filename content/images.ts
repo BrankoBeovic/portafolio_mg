@@ -40,6 +40,12 @@ import artisticos3 from "./img/artisticos-3.jpg";
 import artisticos4 from "./img/artisticos-4.jpg";
 import artisticos5 from "./img/artisticos-5.jpg";
 import artisticos6 from "./img/artisticos-6.jpg";
+import actualizacion1 from "./img/actualizacion-1.jpg";
+import actualizacion2 from "./img/actualizacion-2.jpg";
+import actualizacion3 from "./img/actualizacion-3.jpg";
+import actualizacion4 from "./img/actualizacion-4.jpg";
+import actualizacion5 from "./img/actualizacion-5.jpg";
+import actualizacion6 from "./img/actualizacion-6.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -65,6 +71,13 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  // Actualización profesional: fotos de la carpeta del Drive.
+  "actualizacion-profesional/fundamentacion.jpg": actualizacion1,
+  "actualizacion-profesional/evidencias.jpg": actualizacion2,
+  "actualizacion-profesional/analisis-1.jpg": actualizacion3,
+  "actualizacion-profesional/analisis-2.jpg": actualizacion4,
+  "actualizacion-profesional/analisis-3.jpg": actualizacion5,
+  "actualizacion-profesional/proyeccion-profesional.jpg": actualizacion6,
   // Lenguajes artísticos: fotos de la carpeta del Drive.
   "lenguajes-artisticos/fundamentacion.jpg": artisticos1,
   "lenguajes-artisticos/evidencias.jpg": artisticos2,
@@ -139,4 +152,5 @@ export const horizontalImages = new Set<string>([
   "pensamiento-matematico/evidencia.jpg",
   "pensamiento-matematico/analisis-critico-1.jpg",
   "lenguajes-artisticos/proyeccion-1.jpg",
+  "actualizacion-profesional/evidencias.jpg",
 ]);
