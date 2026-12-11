@@ -80,6 +80,12 @@ body {
 .prose-tqs > * + * {
   margin-top: 1.25em;
 }
+/* Texto justificado; el guionado (lang="es") evita huecos grandes entre palabras en columnas angostas. */
+.prose-tqs p,
+.prose-tqs li {
+  text-align: justify;
+  hyphens: auto;
+}
 .prose-tqs strong,
 .prose-tqs b {
   color: var(--ink);

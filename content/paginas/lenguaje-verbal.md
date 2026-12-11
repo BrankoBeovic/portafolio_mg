@@ -84,20 +84,12 @@ Si bien reconozco cuánto he aprendido, aún me queda mucho por profundizar. Me 
 
 ## Referencias bibliográficas
 
-Anijovich, R., & Cappelletti, G. (2017). *La evaluación como oportunidad*. Paidós.
-
-Bravo Valdivieso, L. (2004). La conciencia fonológica como una posible "zona de desarrollo próximo" para el aprendizaje de la lectura inicial. *Revista Latinoamericana de Psicología, 36*(1), 21–32. [https://www.redalyc.org/articulo.oa?id=80536103](https://www.redalyc.org/articulo.oa?id=80536103)
-
-Bruner, J. S. (1983). *Child's talk: Learning to use language*. W. W. Norton.
-
-Gutiérrez-Fresneda, R., De Vicente-Yagüe Jara, M. I., & Alarcón Postigo, R. (2020). Desarrollo de la conciencia fonológica en el inicio del proceso de aprendizaje de la lectura. *Revista Signos. Estudios de Lingüística, 53*(104), 664–681. [https://doi.org/10.4067/S0718-09342020000300664](https://doi.org/10.4067/S0718-09342020000300664)
-
-Puentes Chávez, D. (2023). Intervención naturalista en el lenguaje oral, en el contexto del aula infantil. *Revista Enfoques Educacionales, 20*(2), 85–104. [https://doi.org/10.5354/2735-7279.2023.73221](https://doi.org/10.5354/2735-7279.2023.73221)
-
-Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación.
-
-Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia: Referente para una práctica pedagógica reflexiva y pertinente*. Ministerio de Educación.
-
-Vygotsky, L. S. (1995). *Pensamiento y lenguaje: Teoría del desarrollo cultural de las funciones psíquicas* (M. M. Rotger, Trad.). Ediciones Fausto. (Trabajo original publicado en 1934).
-
-Wiggins, G., & McTighe, J. (1998). *Understanding by design*. Association for Supervision and Curriculum Development.
+- Anijovich, R., & Cappelletti, G. (2017). *La evaluación como oportunidad*. Paidós.
+- Bravo Valdivieso, L. (2004). La conciencia fonológica como una posible "zona de desarrollo próximo" para el aprendizaje de la lectura inicial. *Revista Latinoamericana de Psicología, 36*(1), 21–32. [https://www.redalyc.org/articulo.oa?id=80536103](https://www.redalyc.org/articulo.oa?id=80536103)
+- Bruner, J. S. (1983). *Child's talk: Learning to use language*. W. W. Norton.
+- Gutiérrez-Fresneda, R., De Vicente-Yagüe Jara, M. I., & Alarcón Postigo, R. (2020). Desarrollo de la conciencia fonológica en el inicio del proceso de aprendizaje de la lectura. *Revista Signos. Estudios de Lingüística, 53*(104), 664–681. [https://doi.org/10.4067/S0718-09342020000300664](https://doi.org/10.4067/S0718-09342020000300664)
+- Puentes Chávez, D. (2023). Intervención naturalista en el lenguaje oral, en el contexto del aula infantil. *Revista Enfoques Educacionales, 20*(2), 85–104. [https://doi.org/10.5354/2735-7279.2023.73221](https://doi.org/10.5354/2735-7279.2023.73221)
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación.
+- Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia: Referente para una práctica pedagógica reflexiva y pertinente*. Ministerio de Educación.
+- Vygotsky, L. S. (1995). *Pensamiento y lenguaje: Teoría del desarrollo cultural de las funciones psíquicas* (M. M. Rotger, Trad.). Ediciones Fausto. (Trabajo original publicado en 1934)
+- Wiggins, G., & McTighe, J. (1998). *Understanding by design*. Association for Supervision and Curriculum Development.

@@ -60,20 +60,12 @@ Como futura educadora de párvulos, me proyecto fortaleciendo mis habilidades in
 
 ## Referencias bibliográficas
 
-Álvarez, M. M., Herrera, O., & Guzmán, N. (2021). Estrategias de acompañamiento educativo y familiar en la educación inicial: Una revisión teórica. *Revista Lasallista de Investigación, 18*(2), 222–228.
-
-Cárdenas-Sacoto, J. H., & Mendoza-Santana, M. I. (2022). Importancia de la participación familiar en la educación de los estudiantes del nivel inicial. *Revista Electrónica Estudios del Desarrollo Social: Cuba y América Latina, 10*(1), 1–12.
-
-Elías Hernández, J. A. (2017). *Diseño y planificación de proyectos educativos: Una adaptación de la metodología de marco lógico al ámbito educativo*. Universidad Autónoma de Ciudad Juárez.
-
-Epstein, J. L. (2013). *Programas efectivos de involucramiento familiar en las escuelas: Estudios y prácticas* (C. Santa Cruz, Trad.). Fundación CAP. (Obra original publicada en 2011).
-
-Fajardo, C. E., Yagual, L. L., Quezada, C. F., Toapanta, M. J., Moreira, K. L., Pasmay, S. V., & Bernal, A. P. (2024). El papel de los padres en la educación inicial: Estrategias innovadoras para la participación familiar. *Ciencia Latina, 8*(4), 9881–9900.
-
-Ministerio de Educación. (2018). *Orientaciones para promover la participación e involucramiento de las familias en educación parvularia*.
-
-Reveco, O. (Comp.). (2014). *Temas para el análisis de la educación parvularia chilena y sus desafíos*. Universidad Central, Instituto Internacional de Educación Infantil.
-
-Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación.
-
-Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia*. Ministerio de Educación.
+- Álvarez, M. M., Herrera, O., & Guzmán, N. (2021). Estrategias de acompañamiento educativo y familiar en la educación inicial: Una revisión teórica. *Revista Lasallista de Investigación, 18*(2), 222–228.
+- Cárdenas-Sacoto, J. H., & Mendoza-Santana, M. I. (2022). Importancia de la participación familiar en la educación de los estudiantes del nivel inicial. *Revista Electrónica Estudios del Desarrollo Social: Cuba y América Latina, 10*(1), 1–12.
+- Elías Hernández, J. A. (2017). *Diseño y planificación de proyectos educativos: Una adaptación de la metodología de marco lógico al ámbito educativo*. Universidad Autónoma de Ciudad Juárez.
+- Epstein, J. L. (2013). *Programas efectivos de involucramiento familiar en las escuelas: Estudios y prácticas* (C. Santa Cruz, Trad.). Fundación CAP. (Obra original publicada en 2011)
+- Fajardo, C. E., Yagual, L. L., Quezada, C. F., Toapanta, M. J., Moreira, K. L., Pasmay, S. V., & Bernal, A. P. (2024). El papel de los padres en la educación inicial: Estrategias innovadoras para la participación familiar. *Ciencia Latina, 8*(4), 9881–9900.
+- Ministerio de Educación. (2018). *Orientaciones para promover la participación e involucramiento de las familias en educación parvularia*.
+- Reveco, O. (Comp.). (2014). *Temas para el análisis de la educación parvularia chilena y sus desafíos*. Universidad Central, Instituto Internacional de Educación Infantil.
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación.
+- Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia*. Ministerio de Educación.

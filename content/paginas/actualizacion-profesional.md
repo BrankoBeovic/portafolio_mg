@@ -80,20 +80,12 @@ Hoy comprendo que actualizarme permanentemente, tal como lo establece nuestro pe
 
 ## Referencias bibliográficas
 
-Agudelo-Ramírez, A., Galvis-Aricapa, J. A., & Villegas-García, E. (2023). Salud bucal en la primera infancia: estrategia con agentes educativas y acudientes. *Revista Cuidarte, 14*(2), Artículo e2676. [https://doi.org/10.15649/cuidarte.2676](https://doi.org/10.15649/cuidarte.2676)
-
-Aránguiz, F. (s. f.). *Manual técnico y guía metodológica: Proyecto "Sonríe Conmigo". Programa de educación y promoción en salud oral preventiva en pacientes pediátricos hospitalizados*. Universidad de los Andes, Facultad de Odontología. [https://online.fliphtml5.com/bvlwn/Sonrie-Conmigo/](https://online.fliphtml5.com/bvlwn/Sonrie-Conmigo/)
-
-Imbernón, F. (2024). Formación del profesorado y políticas educativas. *Revista e-Curriculum, 22*, Artículo e65534. [https://doi.org/10.23925/1809-3876.2024v22e65534](https://doi.org/10.23925/1809-3876.2024v22e65534)
-
-Ley N.º 20.903. (2016). *Crea el Sistema de Desarrollo Profesional Docente y modifica otras normas*. Biblioteca del Congreso Nacional de Chile.
-
-Ministerio de Salud. (2009). *Salud bucal para párvulos: Manual metodológico*. Gobierno de Chile.
-
-Ministerio de Salud. (s. f.). *Programa Sembrando Sonrisas*. [https://www.minsal.cl/sembrando-sonrisas/](https://www.minsal.cl/sembrando-sonrisas/)
-
-Palma, C., Cahuana, A., & Gómez, L. (2010). Guía de orientación para la salud bucal en los primeros años de vida. *Acta Pediátrica Española, 68*(7), 351–357.
-
-Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
-
-Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia: Referente para una práctica pedagógica reflexiva y pertinente*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/sites/34/2019/08/MBE_EP-Final.pdf](https://parvularia.mineduc.cl/wp-content/uploads/sites/34/2019/08/MBE_EP-Final.pdf)
+- Agudelo-Ramírez, A., Galvis-Aricapa, J. A., & Villegas-García, E. (2023). Salud bucal en la primera infancia: estrategia con agentes educativas y acudientes. *Revista Cuidarte, 14*(2), Artículo e2676. [https://doi.org/10.15649/cuidarte.2676](https://doi.org/10.15649/cuidarte.2676)
+- Aránguiz, F. (s. f.). *Manual técnico y guía metodológica: Proyecto "Sonríe Conmigo". Programa de educación y promoción en salud oral preventiva en pacientes pediátricos hospitalizados*. Universidad de los Andes, Facultad de Odontología. [https://online.fliphtml5.com/bvlwn/Sonrie-Conmigo/](https://online.fliphtml5.com/bvlwn/Sonrie-Conmigo/)
+- Imbernón, F. (2024). Formación del profesorado y políticas educativas. *Revista e-Curriculum, 22*, Artículo e65534. [https://doi.org/10.23925/1809-3876.2024v22e65534](https://doi.org/10.23925/1809-3876.2024v22e65534)
+- Ley N.º 20.903. (2016). *Crea el Sistema de Desarrollo Profesional Docente y modifica otras normas*. Biblioteca del Congreso Nacional de Chile.
+- Ministerio de Salud. (s. f.). *Programa Sembrando Sonrisas*. [https://www.minsal.cl/sembrando-sonrisas/](https://www.minsal.cl/sembrando-sonrisas/)
+- Ministerio de Salud. (2009). *Salud bucal para párvulos: Manual metodológico*. Gobierno de Chile.
+- Palma, C., Cahuana, A., & Gómez, L. (2010). Guía de orientación para la salud bucal en los primeros años de vida. *Acta Pediátrica Española, 68*(7), 351–357.
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
+- Subsecretaría de Educación Parvularia. (2019). *Marco para la buena enseñanza de educación parvularia: Referente para una práctica pedagógica reflexiva y pertinente*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/sites/34/2019/08/MBE_EP-Final.pdf](https://parvularia.mineduc.cl/wp-content/uploads/sites/34/2019/08/MBE_EP-Final.pdf)
