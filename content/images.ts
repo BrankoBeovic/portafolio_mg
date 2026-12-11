@@ -30,12 +30,12 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "inicio/lenguajes-artisticos.jpg": portadaLenguajesArtisticos,
   "inicio/pensamiento-matematico.jpg": portadaPensamientoMatematico,
   "inicio/resuelve-problemas.jpg": portadaResuelveProblemas,
-  "sello-identidad-profesional/mi-sello-creatividad-y-cercania-1.jpg": selloCreatividadCercania1,
-  "sello-identidad-profesional/mi-sello-creatividad-y-cercania-2.jpg": selloCreatividadCercania2,
-  "sello-identidad-profesional/de-la-intuicion-a-la-intencionalidad.jpg": selloIntuicion,
-  "sello-identidad-profesional/etica-equipo-y-formacion-1.jpg": selloEticaEquipo1,
-  "sello-identidad-profesional/etica-equipo-y-formacion-2.jpg": selloEticaEquipo2,
-  "sello-identidad-profesional/mirar-hacia-atras.jpg": selloMirarHaciaAtras,
+  "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": selloCreatividadCercania1,
+  "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": selloCreatividadCercania2,
+  "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg": selloIntuicion,
+  "sello-identidad-profesional/el-sello-que-dejo-en-mi-la-universidad-de-los-andes.jpg": selloEticaEquipo1,
+  "sello-identidad-profesional/la-educadora-que-soy-y-la-que-quiero-llegar-a-ser.jpg": selloEticaEquipo2,
+  "sello-identidad-profesional/el-origen-de-mi-vocacion-y-mi-concepcion-inicial-de-la-profesion.jpg": selloMirarHaciaAtras,
 };
 
 export function resolveImage(key?: string): StaticImageData | string | undefined {
@@ -51,12 +51,12 @@ export const imagePositions: Record<string, string> = {
   // Los bloques con números están abajo; el centro de la foto es el torso desenfocado.
   "inicio/pensamiento-matematico.jpg": "50% 90%",
   // Fotos verticales: en móvil (4:3) mantienen las caras a la vista.
-  "sello-identidad-profesional/mi-sello-creatividad-y-cercania-1.jpg": "50% 40%",
-  "sello-identidad-profesional/mi-sello-creatividad-y-cercania-2.jpg": "50% 40%",
+  "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": "50% 40%",
+  "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": "50% 40%",
   // La niña con tutú está algo a la derecha; así el tutú no se corta en el marco vertical.
-  "sello-identidad-profesional/mirar-hacia-atras.jpg": "66% 50%",
+  "sello-identidad-profesional/el-origen-de-mi-vocacion-y-mi-concepcion-inicial-de-la-profesion.jpg": "66% 50%",
   // El grupo está algo a la izquierda de la foto.
-  "sello-identidad-profesional/etica-equipo-y-formacion-1.jpg": "40% 50%",
+  "sello-identidad-profesional/el-sello-que-dejo-en-mi-la-universidad-de-los-andes.jpg": "40% 50%",
 };
 
 /**
@@ -64,5 +64,5 @@ export const imagePositions: Record<string, string> = {
  * en vez del marco vertical por defecto, para no recortar a nadie.
  */
 export const horizontalImages = new Set<string>([
-  "sello-identidad-profesional/de-la-intuicion-a-la-intencionalidad.jpg",
+  "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg",
 ]);
