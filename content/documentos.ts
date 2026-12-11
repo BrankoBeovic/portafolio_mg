@@ -4,6 +4,7 @@ import organizadorPensamientoMatematico from "./img/organizador-pensamiento-mate
 import organizadorActualizacionProfesional from "./img/organizador-actualizacion-profesional.png";
 import organizadorLenguajesArtisticos from "./img/organizador-lenguajes-artisticos.png";
 import organizadorResuelveProblemas from "./img/organizador-resuelve-problemas.png";
+import organizadorSello from "./img/organizador-sello-identidad-profesional.png";
 import entrevistaEducadora1 from "./img/entrevista-educadora-1.jpg";
 import entrevistaEducadora2 from "./img/entrevista-educadora-2.jpg";
 import folletoSonrie1 from "./img/folleto-sonrie-conmigo-1.jpg";
@@ -51,6 +52,7 @@ export const organizadores: Record<string, StaticImageData | undefined> = {
   "lenguajes-artisticos": organizadorLenguajesArtisticos,
   "resuelve-problemas": organizadorResuelveProblemas,
   "actualizacion-profesional": organizadorActualizacionProfesional,
+  "sello-identidad-profesional": organizadorSello,
 };
 
 /**
