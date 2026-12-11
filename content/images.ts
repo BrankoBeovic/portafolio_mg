@@ -27,6 +27,7 @@ import lenguajeVerbal4 from "./img/lenguaje-verbal-4.jpg";
 import lenguajeVerbal5 from "./img/lenguaje-verbal-5.jpg";
 import lenguajeVerbal6 from "./img/lenguaje-verbal-6.jpg";
 import lenguajeVerbal7 from "./img/lenguaje-verbal-7.jpg";
+import lenguajeVerbal8 from "./img/lenguaje-verbal-8.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -60,6 +61,7 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguaje-verbal/analisis-3.jpg": lenguajeVerbal5,
   "lenguaje-verbal/analisis-4.jpg": lenguajeVerbal6,
   "lenguaje-verbal/proyeccion-y-reflexion-1.jpg": lenguajeVerbal7,
+  "lenguaje-verbal/proyeccion-y-reflexion-2.jpg": lenguajeVerbal8,
   // Juego como eje articulador: una foto por espacio, en el orden de la página.
   "juego-eje-articulador/fundamentacion.jpg": juego1,
   "juego-eje-articulador/evidencia.jpg": juego2,
@@ -107,4 +109,5 @@ export const horizontalImages = new Set<string>([
   "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg",
   "lenguaje-verbal/analisis-1.jpg",
   "lenguaje-verbal/analisis-3.jpg",
+  "lenguaje-verbal/proyeccion-y-reflexion-2.jpg",
 ]);
