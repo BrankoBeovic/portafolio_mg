@@ -46,6 +46,11 @@ import actualizacion3 from "./img/actualizacion-3.jpg";
 import actualizacion4 from "./img/actualizacion-4.jpg";
 import actualizacion5 from "./img/actualizacion-5.jpg";
 import actualizacion6 from "./img/actualizacion-6.jpg";
+import resuelve1 from "./img/resuelve-1.jpg";
+import resuelve2 from "./img/resuelve-2.jpg";
+import resuelve3 from "./img/resuelve-3.jpg";
+import resuelve4 from "./img/resuelve-4.jpg";
+import resuelve5 from "./img/resuelve-5.jpg";
 
 /**
  * Mapa de imágenes. Las claves son las rutas del portafolio original
@@ -71,6 +76,12 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  // Resuelve problemas: fotos de la carpeta del Drive.
+  "resuelve-problemas/fundamentacion.jpg": resuelve1,
+  "resuelve-problemas/evidencia.jpg": resuelve2,
+  "resuelve-problemas/analisis-critico-y-reflexion-profesional-1.jpg": resuelve3,
+  "resuelve-problemas/analisis-critico-y-reflexion-profesional-2.jpg": resuelve4,
+  "resuelve-problemas/proyeccion-y-reflexion-profesional.jpg": resuelve5,
   // Actualización profesional: fotos de la carpeta del Drive.
   "actualizacion-profesional/fundamentacion.jpg": actualizacion1,
   "actualizacion-profesional/evidencias.jpg": actualizacion2,
@@ -153,4 +164,6 @@ export const horizontalImages = new Set<string>([
   "pensamiento-matematico/analisis-critico-1.jpg",
   "lenguajes-artisticos/proyeccion-1.jpg",
   "actualizacion-profesional/evidencias.jpg",
+  "resuelve-problemas/analisis-critico-y-reflexion-profesional-1.jpg",
+  "resuelve-problemas/proyeccion-y-reflexion-profesional.jpg",
 ]);
