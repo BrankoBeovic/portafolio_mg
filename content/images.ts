@@ -30,6 +30,13 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "inicio/lenguajes-artisticos.jpg": portadaLenguajesArtisticos,
   "inicio/pensamiento-matematico.jpg": portadaPensamientoMatematico,
   "inicio/resuelve-problemas.jpg": portadaResuelveProblemas,
+  // Portada (hero) de cada página: la misma foto de su tarjeta en el inicio.
+  "actualizacion-profesional/portada.jpg": portadaActualizacion,
+  "juego-eje-articulador/portada.jpg": portadaJuego,
+  "lenguaje-verbal/portada.jpg": portadaLenguajeVerbal,
+  "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
+  "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
+  "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
   "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": selloCreatividadCercania1,
   "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": selloCreatividadCercania2,
   "sello-identidad-profesional/la-transformacion-de-mi-mirada-y-mi-actuar-pedagogico.jpg": selloIntuicion,
@@ -50,6 +57,7 @@ export function resolveImage(key?: string): StaticImageData | string | undefined
 export const imagePositions: Record<string, string> = {
   // Los bloques con números están abajo; el centro de la foto es el torso desenfocado.
   "inicio/pensamiento-matematico.jpg": "50% 90%",
+  "pensamiento-matematico/portada.jpg": "50% 90%",
   // Fotos verticales: en móvil (4:3) mantienen las caras a la vista.
   "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": "50% 40%",
   "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": "50% 40%",
