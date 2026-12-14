@@ -144,7 +144,7 @@ export const imagePositions: Record<string, string> = {
   // Los bloques con números están abajo; el centro de la foto es el torso desenfocado.
   "inicio/pensamiento-matematico.jpg": "50% 90%",
   "pensamiento-matematico/portada.jpg": "50% 90%",
-  "sello-identidad-profesional/portada.jpg": "50% 30%",
+  "sello-identidad-profesional/portada.jpg": "50% 40%",
   // Fotos verticales: en móvil (4:3) mantienen las caras a la vista.
   "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": "50% 40%",
   "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": "50% 40%",
