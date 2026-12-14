@@ -29,7 +29,7 @@ export default function PageSections({
   sections: Section[];
   accent: Accent;
   docs?: Documentos;
-  /** Organizador gráfico: va al final del contenido, antes de las referencias. */
+  /** Organizador gráfico: va al inicio, justo después del criterio del perfil de egreso. */
   organizer?: StaticImageData;
   title: string;
 }) {
@@ -51,6 +51,27 @@ export default function PageSections({
 
   return (
     <>
+      {organizer && (
+        <ColorShell accent={accent === "lavender" ? "sage" : "lavender"} id="organizador-grafico">
+          <div className="mx-auto w-full max-w-7xl px-5 md:px-8">
+            <div className="mb-10 grid gap-6 md:mb-12 md:grid-cols-12">
+              <div className="md:col-span-7">
+                <p className="mb-5 flex items-center gap-2 text-sm font-medium tracking-tight text-ink-soft">
+                  <span className="size-1.5 rounded-full bg-ink" />
+                  Síntesis
+                </p>
+                <h2 className="text-[length:var(--text-h2)] leading-[var(--text-h2--line-height)] tracking-[var(--text-h2--letter-spacing)] text-balance">
+                  Organizador gráfico
+                </h2>
+              </div>
+              <p className="text-[length:var(--text-body)] text-ink-soft md:col-span-5 md:self-end">
+                La fundamentación, la experiencia y su análisis en un solo esquema.
+              </p>
+            </div>
+            <Organizer image={organizer} alt={`Organizador gráfico: ${title}`} fileName={`Organizador gráfico - ${title}.png`} />
+          </div>
+        </ColorShell>
+      )}
       {body.map((s, n) => {
         const section = s;
         const img = `${slug}/${slugify(s.title)}`;
@@ -73,27 +94,6 @@ export default function PageSections({
           </ProseFlow>
         );
       })}
-      {organizer && (
-        <ColorShell accent="lavender" id="organizador-grafico">
-          <div className="mx-auto w-full max-w-7xl px-5 md:px-8">
-            <div className="mb-10 grid gap-6 md:mb-12 md:grid-cols-12">
-              <div className="md:col-span-7">
-                <p className="mb-5 flex items-center gap-2 text-sm font-medium tracking-tight text-ink-soft">
-                  <span className="size-1.5 rounded-full bg-ink" />
-                  Síntesis
-                </p>
-                <h2 className="text-[length:var(--text-h2)] leading-[var(--text-h2--line-height)] tracking-[var(--text-h2--letter-spacing)] text-balance">
-                  Organizador gráfico
-                </h2>
-              </div>
-              <p className="text-[length:var(--text-body)] text-ink-soft md:col-span-5 md:self-end">
-                La fundamentación, la experiencia y su análisis en un solo esquema.
-              </p>
-            </div>
-            <Organizer image={organizer} alt={`Organizador gráfico: ${title}`} fileName={`Organizador gráfico - ${title}.png`} />
-          </div>
-        </ColorShell>
-      )}
       {refs && <ReferencesSection section={refs} />}
     </>
   );
