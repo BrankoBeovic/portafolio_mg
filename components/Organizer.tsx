@@ -3,14 +3,25 @@
 import { useCallback, useEffect, useState } from "react";
 import Image, { type StaticImageData } from "next/image";
 import { AnimatePresence, motion } from "motion/react";
-import { Chevron } from "./PillButton";
+import PillButton, { Chevron } from "./PillButton";
 
 /**
  * Organizador gráfico: imagen alta con texto pequeño.
  * Se muestra completa (sin recortar) y, al tocarla, se abre un visor a pantalla
  * completa donde se lee en grande y se recorre con scroll.
  */
-export default function Organizer({ image, alt, fileName }: { image: StaticImageData; alt: string; fileName: string }) {
+export default function Organizer({
+  image,
+  alt,
+  fileName,
+  next,
+}: {
+  image: StaticImageData;
+  alt: string;
+  fileName: string;
+  /** Página siguiente del recorrido: botón a la derecha de las acciones. */
+  next?: { href: string; label: string };
+}) {
   const [open, setOpen] = useState(false);
   const close = useCallback(() => setOpen(false), []);
 
@@ -46,6 +57,12 @@ export default function Organizer({ image, alt, fileName }: { image: StaticImage
             <path d="M6 1.5v7M3 5.5l3 3 3-3M2 10.5h8" />
           </svg>
         </a>
+        {next && (
+          <PillButton href={next.href} external={false} className="md:ml-auto">
+            <span aria-hidden>Siguiente</span>
+            <span className="sr-only">Siguiente: {next.label}</span>
+          </PillButton>
+        )}
       </div>
 
       <button

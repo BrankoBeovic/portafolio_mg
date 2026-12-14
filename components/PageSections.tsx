@@ -24,6 +24,7 @@ export default function PageSections({
   docs,
   organizer,
   title,
+  next,
 }: {
   slug: string;
   sections: Section[];
@@ -32,6 +33,8 @@ export default function PageSections({
   /** Organizador gráfico: va al inicio, justo después del criterio del perfil de egreso. */
   organizer?: StaticImageData;
   title: string;
+  /** Página siguiente, para el botón «Siguiente» junto al organizador. */
+  next?: { href: string; label: string };
 }) {
   const start = cycle.indexOf(accent);
   const body = sections.filter((s) => !/referencias/i.test(s.title));
@@ -68,7 +71,7 @@ export default function PageSections({
                 La fundamentación, la experiencia y su análisis en un solo esquema.
               </p>
             </div>
-            <Organizer image={organizer} alt={`Organizador gráfico: ${title}`} fileName={`Organizador gráfico - ${title}.png`} />
+            <Organizer image={organizer} alt={`Organizador gráfico: ${title}`} fileName={`Organizador gráfico - ${title}.png`} next={next} />
           </div>
         </ColorShell>
       )}

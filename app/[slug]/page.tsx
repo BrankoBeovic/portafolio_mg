@@ -70,6 +70,7 @@ export default async function PortfolioPage({ params }: PageProps<"/[slug]">) {
         docs={withPdfs ? (documentos[slug] ?? {}) : undefined}
         organizer={organizadores[slug]}
         title={item.label}
+        next={{ href: `/${next.slug}`, label: next.label }}
       />
 
       {/* Siguiente página */}
