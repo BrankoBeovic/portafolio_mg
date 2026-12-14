@@ -6,6 +6,7 @@ import portadaLenguajeVerbal from "./img/portada-lenguaje-verbal.jpg";
 import portadaLenguajesArtisticos from "./img/portada-lenguajes-artisticos.jpg";
 import portadaPensamientoMatematico from "./img/portada-pensamiento-matematico.jpg";
 import portadaResuelveProblemas from "./img/portada-resuelve-problemas.jpg";
+import portadaSello from "./img/portada-sello-identidad-profesional.jpg";
 import selloCreatividadCercania1 from "./img/sello-creatividad-cercania-1.jpg";
 import selloCreatividadCercania2 from "./img/sello-creatividad-cercania-2.jpg";
 import selloIntuicion from "./img/sello-intuicion-intencionalidad.jpg";
@@ -76,6 +77,7 @@ export const images: Record<string, StaticImageData | string | undefined> = {
   "lenguajes-artisticos/portada.jpg": portadaLenguajesArtisticos,
   "pensamiento-matematico/portada.jpg": portadaPensamientoMatematico,
   "resuelve-problemas/portada.jpg": portadaResuelveProblemas,
+  "sello-identidad-profesional/portada.jpg": portadaSello,
   // Resuelve problemas: fotos de la carpeta del Drive.
   "resuelve-problemas/fundamentacion.jpg": resuelve1,
   "resuelve-problemas/evidencia.jpg": resuelve2,
@@ -142,6 +144,7 @@ export const imagePositions: Record<string, string> = {
   // Los bloques con números están abajo; el centro de la foto es el torso desenfocado.
   "inicio/pensamiento-matematico.jpg": "50% 90%",
   "pensamiento-matematico/portada.jpg": "50% 90%",
+  "sello-identidad-profesional/portada.jpg": "50% 30%",
   // Fotos verticales: en móvil (4:3) mantienen las caras a la vista.
   "sello-identidad-profesional/aprender-de-mis-propias-dificultades.jpg": "50% 40%",
   "sello-identidad-profesional/mi-sello-profesional-y-los-principios-eticos-que-orientan-mi-actuar.jpg": "50% 40%",

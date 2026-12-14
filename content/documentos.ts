@@ -112,8 +112,7 @@ export const documentos: Record<string, Documentos> = {
           },
         ],
       },
-      // Pendiente: copiar el PDF a /public/docs/actualizacion-profesional/estudio-complementario.pdf y escribir aquí la ruta.
-      { tipo: "pdf", titulo: "Estudio complementario", href: "" },
+      { tipo: "pdf", titulo: "Estudio complementario", href: "/docs/actualizacion-profesional/estudio-complementario.pdf" },
     ],
   },
   "resuelve-problemas": {
