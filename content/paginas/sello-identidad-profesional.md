@@ -74,5 +74,5 @@ Hoy tengo la oportunidad de dedicarme a una profesión que me permite ser creati
 
 ## Referencias bibliográficas
 
-- Subsecretaría de Educación Parvularia. (2018). Bases curriculares de la educación parvularia. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
 - Universidad de los Andes. (s. f.). *Perfiles de egreso Educación: Educación de Párvulos con Menciones*. Recuperado el 11 de diciembre de 2026, de [https://www.uandes.cl/universidad/facultades/ciencias-sociales/escuela-educacion/perfiles-de-egreso/](https://www.uandes.cl/universidad/facultades/ciencias-sociales/escuela-educacion/perfiles-de-egreso/)

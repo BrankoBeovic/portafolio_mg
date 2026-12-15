@@ -76,6 +76,6 @@ Hoy comprendo que trabajar las artes en la primera infancia no busca formar gran
 
 - Eisner, E. W. (2002). *The arts and the creation of mind*. Yale University Press.
 - Porstein, A. M. (2008). Expresión corporal con niños de cuatro a seis años. En F. Origlio, L. Bianchi, A. M. Porstein y A. Zaina, *Arte desde la cuna: Educación inicial para niños desde los cuatro hasta los seis años* (pp. 35–77). Editorial Nazhira.
-- Subsecretaría de Educación Parvularia. (2018). Bases curriculares de la educación parvularia. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
+- Subsecretaría de Educación Parvularia. (2018). *Bases curriculares de la educación parvularia*. Ministerio de Educación. [https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf](https://parvularia.mineduc.cl/wp-content/uploads/2018/03/Bases_Curriculares_Ed_Parvularia_2018.pdf)
 - Subsecretaría de Educación Parvularia. (2020). *Lenguajes artísticos: Orientaciones técnico-pedagógicas para el nivel de Educación Parvularia*.
 - Universidad de los Andes. (s. f.). *Perfiles de egreso Educación: Educación de Párvulos con Menciones*. Recuperado el 11 de diciembre de 2026, de [https://www.uandes.cl/universidad/facultades/ciencias-sociales/escuela-educacion/perfiles-de-egreso/](https://www.uandes.cl/universidad/facultades/ciencias-sociales/escuela-educacion/perfiles-de-egreso/)
