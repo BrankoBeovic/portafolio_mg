@@ -66,7 +66,6 @@ export const organizadores: Record<string, StaticImageData | undefined> = {
 export const documentos: Record<string, Documentos> = {
   "lenguaje-verbal": {
     planificacion: "/docs/lenguaje-verbal/planificacion.pdf",
-    // Versión anonimizada: los nombres de los niños y niñas se reemplazaron por un número.
     evaluacion: "/docs/lenguaje-verbal/evaluacion.pdf",
     video: "/videos/lenguaje-verbal.mp4",
     videoPoster: "/videos/lenguaje-verbal.jpg",
@@ -79,7 +78,6 @@ export const documentos: Record<string, Documentos> = {
   },
   "lenguajes-artisticos": {
     planificacion: "/docs/lenguajes-artisticos/planificacion.pdf",
-    // Versión anonimizada: los nombres de los niños y niñas se reemplazaron por un número.
     evaluacion: "/docs/lenguajes-artisticos/evaluacion.pdf",
     video: "/videos/lenguajes-artisticos.mp4",
     videoPoster: "/videos/lenguajes-artisticos.jpg",
